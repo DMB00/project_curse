@@ -52,3 +52,4 @@ class TestMain:
         mock_load.side_effect = Exception("Load error")
 
         demo_all_functionality()
+
